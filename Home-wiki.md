@@ -19,5 +19,24 @@ Markdown是一种可以使用普通文本编辑器编写的标记语言，通过
 * 啊啊啊
 
 
-`goog stuid`
+```
+package controllers
+
+import (
+	"github.com/astaxie/beego"
+)
+
+type MainController struct {
+	beego.Controller
+}
+
+func (c *MainController) Get() {
+	c.Data["Website"] = "beego.me"
+	c.Data["Email"] = "astaxie@gmail.com"
+	c.Data["className"] = "astaxie@gmail.com"
+	c.Data["message"] = "astaxie@gmail.com"
+
+	c.TplName = "index.html"
+}
+```
 
